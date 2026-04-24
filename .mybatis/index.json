@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "timestamp": 1777043116904,
+  "projectRoot": "d:\\project\\test",
+  "entries": [
+    {
+      "path": "target\\classes\\com\\example\\test\\TestApplication.class",
+      "mtime": 1777043115932.1543,
+      "size": 839,
+      "mapperScan": {
+        "basePackages": [
+          "com.example.test.infrastructure.mapper"
+        ],
+        "sourceFile": "d:\\project\\test\\target\\classes\\com\\example\\test\\TestApplication.class"
+      }
+    }
+  ]
+}
